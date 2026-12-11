@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Colección de calzado Luifer. Descubrí nuestros modelos."
+    />
+    <meta name="theme-color" content="#fff7f5" />
+    <title>Calzado Luifer — Nuestros modelos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italianno&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Calzado Luifer, inicio">
+        <span class="brand-kicker">
+          CALZADO
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12c4-5 8-5 11 0s5 5 7 0M6 17c3-3 6-3 9 0" />
+            <path d="m16 5 2-2 2 2-2 2z" />
+          </svg>
+        </span>
+        <span class="brand-name">LUIFER</span>
+        <svg class="brand-shoe" viewBox="0 0 190 58" role="img" aria-label="Ilustración de una sandalia">
+          <path d="M31 13c-5 17 4 25 21 28l55 8c14 2 25-2 35-10" />
+          <path d="M30 13c9 2 20 1 32-2 7-2 14-1 20 2l-3 5c-10-2-22-1-35 2-7 1-12 0-14-2z" />
+          <path d="M57 42c8-8 12-17 13-27m-13 27 33-5c7-1 13-5 17-11m-50 16 15-1m48-2c-2-10-7-17-15-21m14 22 17-10" />
+          <path d="M41 45h17m78-4 5 2m-5-2 2 5" />
+          <circle cx="31" cy="13" r="2" />
+        </svg>
+        <span class="brand-sparkle sparkle-one">✦</span>
+        <span class="brand-sparkle sparkle-two">♡</span>
+      </a>
+      <p class="eyebrow">COLECCIÓN · SOLO PARA MOSTRAR MODELOS</p>
+    </header>
+
+    <main>
+      <section class="collection" id="coleccion" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <span class="section-overline">Un toque especial para cada paso</span>
+          <h1 id="collection-title">Nuestros Modelos</h1>
+          <p>Elegí una sección para descubrir sus modelos</p>
+        </div>
+        <div class="category-tabs" role="group" aria-label="Secciones de sandalias">
+          <button class="category-tab active" type="button" data-category="planas" aria-pressed="true">Planas</button>
+          <button class="category-tab" type="button" data-category="tacon-bajo" aria-pressed="false">Tacón bajo</button>
+          <button class="category-tab" type="button" data-category="tacon-alto" aria-pressed="false">Tacón alto</button>
+        </div>
+        <h2 class="category-title" id="category-title">Sandalias planas</h2>
+        <div class="model-grid" id="model-list" aria-live="polite"></div>
+        <p class="catalog-note">Un catálogo visual para conocer nuestros modelos.</p>
+      </section>
+
+      <section class="contact" id="contacto" aria-labelledby="contact-title">
+        <span class="contact-flower" aria-hidden="true">✿</span>
+        <h2 id="contact-title">Gracias por visitarnos</h2>
+        <p>Esperamos que encuentres tu próximo modelo favorito.</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="#inicio">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" /></svg>
+        <span>Inicio</span>
+      </a>
+      <a class="active" href="#coleccion" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15c2-1 4-1 6 0l3 2 4-1 4 1-1 3H8l-5-2z" /><path d="M7 14 9 7l4 2 3 6m-7-8 2-3 4 3" /></svg>
+        <span>Colección</span>
+      </a>
+      <a href="#contacto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+        <span>Contacto</span>
+      </a>
+    </nav>
+    <dialog class="photo-viewer" id="photo-viewer" aria-labelledby="viewer-title">
+      <div class="photo-viewer-header">
+        <p id="viewer-title"></p>
+        <button class="photo-viewer-close" type="button" aria-label="Cerrar foto">×</button>
+      </div>
+      <img class="photo-viewer-image" alt="" />
+      <p class="photo-viewer-caption"></p>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
